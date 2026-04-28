@@ -1,0 +1,31 @@
+/* selection */
+/* h1::selection{
+    color: purple;
+    background-color: peru;
+} */
+ /* first letter */
+ /* h1::first-letter{
+    color: brown;
+ } */
+ /* first line */
+ /* h2::first-line{
+    color: purple;
+    background-color: aquamarine;
+ } */
+  /* marker */
+  /* li::marker{
+    content:"😁";
+  } */
+   /* before */
+   /* h1::before{
+    content: "😁😁";
+   } */
+   /* after */
+   /* h2::after{
+    content: "😒";
+   } */
+    /*input placeholder */
+    input::placeholder{
+        color: purple;
+        background-color: bisque;
+    }

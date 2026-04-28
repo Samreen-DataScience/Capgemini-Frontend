@@ -1,0 +1,74 @@
+#out{
+    background-color: rgb(189, 219, 209);
+    height: 650px;
+    width: 500px;
+    margin: 40px auto;
+    padding-top: 20px;
+    
+}
+#in{
+    background-color: whitesmoke;
+    height: 550px;
+    width: 400px;
+    margin: 40px auto;
+    padding-left: 10px;
+    border-radius: 10px;
+    
+}
+#name{
+    display: flex;
+    gap: 120px;
+}
+#radio{
+    display: flex;
+    gap: 15px;
+    margin-top: 9px;
+}
+#radio1,#radio2{
+    border: 1px solid grey;
+    border-radius: 4px;
+    padding: 4px;
+    padding-right: 50px;
+}
+#email{
+    width: 370px;
+    padding: 4px;
+    margin-top: 8px;
+
+}
+#inputs{
+    display:flex;
+    gap: 10px;
+    margin-top: 9px;
+    /* padding: 5px; */
+    height: 35px;
+}
+#consent{
+    margin-top: 12px;
+}
+button{
+    margin-top: 20px;
+    background-color: rgb(14, 149, 144);
+    padding: 8px;
+    border-radius: 5px;
+    padding-left: 180px;
+    padding-right: 160px;
+    color: white;
+    text-align: center;
+}
+#mssg{
+    margin-top: 5px;
+}
+h1{
+    padding-top: 20px;
+}
+#input1{
+    width: 150%;
+    margin-right: 35px;
+}
+#input2{
+    width: 150%;
+    margin-right: 200px;
+}
+
+

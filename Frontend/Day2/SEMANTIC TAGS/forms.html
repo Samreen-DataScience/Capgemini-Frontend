@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="">
+    <label for="a">Name:</label>
+    <input name="username" id="a" type="text" placeholder="Enter your name" minlenght="3" maxlength="10" required>
+    <br><br>
+    <label for="b">Email:</label>
+    <input name="email"  id ="b" type="email" placeholder="Enter your email">
+    <br><br>
+    <label for="c">Password:</label>
+    <input  name="password"  id="c" type="password" placeholder="Enter your password" required>
+    <br><br>
+    <label for="d">Age:</label>
+    <input min="2000-01-12" max="2025-01-13" name="age" id="d" type="number" placeholder="Enter your age" min="1" max="25">
+    <br><br>
+    <label for="e">DOB:</label>
+    <input name="dob"   id="e" type="date" placeholder="Enter your dob">
+    <br><br>
+    <label for="f">Prefered time:</label>
+    <input  name="time"  id="f" type="time" placeholder="Enter time">
+    <br><br>
+    <label for="g">Resume:</label>
+    <input  name="Resume"  id="g" type="file" multiple>
+    <br><br>
+    <label for="h">Experience:</label>
+    <input  name="exp"  id="h" type="range">
+    <br><br>                                                                                                               
+    <label>Gender:</label>
+    <input name="gender" value="male" type="radio">male
+    <input name="gender" value="female" type="radio">female
+    <input name="gender" value="others" type="radio">others
+    <br><br>
+    <label>Hobbies:</label>
+    <input  name="Hobbies" value="playing" type="checkbox">playing
+    <input name="Hobbies" value="reading" type="checkbox">reading
+    <input name="Hobbies" value="drawing" type="checkbox">drawing
+    <br><br>
+    <label>City:</label>
+    <select name="" id="">
+        <option value="">select</option>
+        <option value="">Banglore</option>
+        <option value="">Hyderabad</option>
+        <option value="">Punjab</option>
+    </select>
+    <br><br>
+    <label>Location:</label>
+    <input list="city" type="text">
+    <datalist id="city">
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Banglore">Banglore</option>
+        <option value="Punjab">Punjab</option>
+    </datalist>
+    <br><br>
+    <input type="text" value="India" readonly>
+    <br><br>
+    <label for="">Referal code:</label>
+    <input type="text" value="ABC123" disabled>
+    <br><br>
+    <button>SUBMIT</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.a{
+    border: 2px solid black;
+    height: 500px;
+    width: 500px;
+}
+.b{
+    border: 2px solid black;
+    height: 400px;
+    width: 400px;
+    margin-top: 40px auto;
+}

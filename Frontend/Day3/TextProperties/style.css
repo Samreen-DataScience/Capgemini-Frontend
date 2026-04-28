@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    /* text-align: end; */
+    /* text-align: start; */
+    text-transform: uppercase;
+    /* text-transform: lowercase; */
+    /* text-transform: capitalize; */
+    letter-spacing: 7px;
+    word-spacing: 5px;
+    /* text-decoration: line-through; */
+    text-decoration: underline;
+    /* text-decoration: overline; */
+}

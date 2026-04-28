@@ -1,0 +1,25 @@
+.container{
+    border: 2px solid grey;
+    background-color: black;
+    color: white;
+    display: flex;
+    padding: 14px;
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+.ham{
+    display: none;
+    color: white;
+}
+@media(max-width:600px){
+    .menu{
+        display: none;
+    }
+    .ham{
+        display: block;
+    }
+}

@@ -1,0 +1,19 @@
+.container{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+}
+.main{
+    display: none;
+    color: white;
+}
+@media(max-width:600px){
+    .main{
+        display: block;
+    }
+    .sidebar{
+        display: none;
+    }
+}

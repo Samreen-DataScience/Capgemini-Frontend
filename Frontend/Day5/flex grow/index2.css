@@ -1,0 +1,30 @@
+.container{
+    /* border: 2px solid grey; */
+    display: flex;
+    height: 70vh;
+}
+.sidebar{
+    /* border: 2px solid rgb(185, 81, 81); */
+    background-color: grey;
+    padding: 20px;
+    flex-grow: 0.5;
+    text-align: center;
+    padding-top: 70px;
+}
+.menu{
+    /* border: 2px solid rgb(81, 185, 81); */
+    flex-grow: 2;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    padding-top: 70px;
+}
+h2{
+    text-decoration: underline;
+    
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+}

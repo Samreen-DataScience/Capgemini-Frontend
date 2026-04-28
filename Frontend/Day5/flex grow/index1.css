@@ -1,0 +1,34 @@
+nav{
+    border: 2px solid black;
+    display: flex;
+    padding: 7px;
+}
+a{
+    text-decoration: none;
+    padding: 10px;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.logo{
+    /* border: 2px solid red; */
+    padding-left: 20px;
+}
+.menu{
+    /* border: 2px solid green; */
+    flex-grow: 1;
+    text-align: center;
+    text-decoration: none;
+}
+.login{
+    /* border: 2px solid blueviolet; */
+    padding-right: 20px;
+}
+a:hover{
+    color: black;
+    border: 2px solid black;
+    background-color: yellowgreen;
+}

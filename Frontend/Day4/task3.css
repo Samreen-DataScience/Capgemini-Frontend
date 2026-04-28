@@ -1,0 +1,37 @@
+#first{
+    border: 2px dashed black;
+    background-color: yellowgreen;
+}
+#second{
+    border: 3px solid black;
+    background-color: olive;
+}
+#fourth{
+
+    border: 2px solid red;
+    padding: 15px;
+    background-color: aqua;
+}
+
+#image1{
+    
+    padding: 15px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    height: 200px;
+}
+#image2{
+    padding: 15px;
+    border: 3px solid rgb(14, 14, 68);
+    background-color: yellow;
+    height: 200px;
+    box-sizing: border-box;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+#image3{
+    padding: 15px;
+    height: 200px;
+    background-color: rgb(55, 104, 88);
+    box-sizing: border-box;
+}

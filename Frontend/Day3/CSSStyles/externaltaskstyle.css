@@ -1,0 +1,18 @@
+button{
+    background-color: purple;
+    color: white;
+}
+label{
+    color: orangered;
+    
+}
+fieldset{
+    height: 300px;
+    width: 200px;
+    border: 2px solid;
+   background-color: aquamarine;
+    margin: 100px auto;
+}
+legend{
+    color: brown9;
+}

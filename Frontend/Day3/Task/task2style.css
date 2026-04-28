@@ -1,0 +1,21 @@
+div{
+    border: 2px solid purple;
+    border-radius: 2px;
+    height: 250px;
+    width: 250px;
+    text-align: center;
+    border-radius: 14px;
+    margin: 200px auto;
+    padding-top: 25px;
+    background-color:aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: medium;
+}
+button{
+    color: white;
+    background-color: rgb(9, 100, 26);
+    border-radius: 14px;
+    padding: 6px 15px;
+    margin-top: 20px;
+
+}

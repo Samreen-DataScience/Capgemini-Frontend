@@ -1,0 +1,15 @@
+.container{
+    border: 2px solid black;
+    display: flex;
+}
+.menu{
+    border: 2px solid red;
+    flex-shrink: 1;
+    /* padding: 10px; */
+    flex-grow: 1;
+}
+.logo{
+    border: 2px solid green;
+    padding: 10px;
+    flex-grow: 1;
+}

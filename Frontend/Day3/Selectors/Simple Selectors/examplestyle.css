@@ -1,0 +1,15 @@
+#head{
+    color: blueviolet;
+}
+.head1{
+    color: purple;
+}
+p{
+    color: green;
+}
+#head,.head1,p{
+    background-color: cadetblue;
+}
+*{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

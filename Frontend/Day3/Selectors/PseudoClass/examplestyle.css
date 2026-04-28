@@ -1,0 +1,20 @@
+a:link{
+    color: white;
+    background-color: purple;
+}
+a:visited{
+    color: black;
+    background-color:aqua;
+}
+a:active{
+    color: palevioletred;
+    background-color: magenta;
+}
+input:focus{
+    background-color: blanchedalmond;
+    font-size: large;
+}
+button:hover{
+    color: purple;
+    background-color: bisque;
+}

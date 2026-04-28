@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Order</title>
+
+    <style>
+        
+
+        fieldset {
+            width: 70%;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+            
+        }
+
+        legend {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-spacing: 10px;
+        }
+
+        input, select, textarea {
+            padding: 5px;
+        }
+
+        .menu img {
+            width: 60px;
+            vertical-align: middle;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .submit-btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: orange;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    
+
+<form>
+    <fieldset>
+        <legend>🍕 Pizza Order Here 🍕</legend>
+
+        
+        <table>
+            <tr>
+                <td>First Name:</td>
+                <td><input type="text" name="fname" placeholder="First Name"></td>
+            </tr>
+            <tr>
+                <td>Last Name:</td>
+                <td><input type="text" name="lname" placeholder="Last Name"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email" placeholder="abc@example.com"></td>
+            </tr>
+            <tr>
+                <td>Contact:</td>
+                <td><input type="text" name="contact" placeholder="Ex-123456789"></td>
+            </tr>
+            <tr>
+                <td>Preferred Delivery Date:</td>
+                <td><input type="date" name="date"></td>
+            </tr>
+            <tr>
+                <td>Size:</td>
+                <td>
+                    <input type="radio" name="size"> Small
+                    <input type="radio" name="size"> Medium
+                    <input type="radio" name="size"> Large
+                </td>
+            </tr>
+            <tr>
+                <td><mark>Outlet:</mark></td>
+                <td>
+                    <select name="outlet">
+                        <option>Select Outlet</option>
+                        <option>Hyderabad</option>
+                        <option>Bangalore</option>
+                        <option>Delhi</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+       
+        <p class="section-title">Menu👇</p>
+
+        <table class="menu">
+            <tr>
+                <td><img src="./image1.png"></td>
+                <td>
+                    <input type="checkbox" name="pizza1">
+                    Hawaiian (150₹ <strike>170₹</strike>)
+                </td>
+                <td>
+                    Qty:
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><img src="./image2.png"></td>
+                <td>
+                    <input type="checkbox" name="pizza2">
+                    Pepperoni (140₹ <strike>160₹</strike>)
+                </td>
+                <td>
+                    Qty:
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><img src="./image.png"></td>
+                <td>
+                    <input type="checkbox" name="pizza3">
+                    Vegetable (130₹ <strike>150₹</strike>)
+                </td>
+                <td>
+                    Qty:
+                    <select>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+        
+        <p class="section-title">Extra Details👇</p>
+
+        <table>
+            <tr>
+                <td>💳   Credit Card:</td>
+                <td>
+                    <input type="text" placeholder="1234-5678-9123-1111">
+                    <button type="button">Verify Card</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>📍 Pin:</td>
+                <td><input type="password" placeholder="451604"></td>
+            </tr>
+
+            <tr>
+                <td>📸 <mark><u>Upload photo for discount:</u></mark></td>
+                <td><input type="file"></td>
+            </tr>
+
+            <tr>
+                <td> 🗒️<mark>Additional Note:</mark></td>
+                <td>
+                    <textarea rows="4" cols="30" placeholder="If any Additional requirement there please metion here.."></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td> ⭐<mark>Rating</mark></td>
+                <td><input type="range" min="1" max="5"></td>
+            </tr>
+        </table>
+
+        
+        <center>
+            <button class="submit-btn">Submit Order</button>
+        </center>
+
+    </fieldset>
+</form>
+
+</body>
+</html>

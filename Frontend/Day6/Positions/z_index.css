@@ -1,0 +1,31 @@
+.a{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: palegoldenrod;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+.b{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: palegreen;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    z-index: 2;
+}
+.c{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: plum;
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    z-index: 3;
+
+}

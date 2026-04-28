@@ -1,0 +1,61 @@
+/* #parent{
+    border: 2px solid black;
+    background-color: aliceblue;
+    height: 400px;
+    width: 400px;
+}
+#child{
+    border: 2px solid red;
+    background-color: antiquewhite;
+    height: 50%;
+    width: 50%;
+} */
+ /* ==========Body as a PARENT=================== */
+ /* body{
+    background-color: aliceblue;
+    border: 2px solid black;
+    height: 400px;
+    width:  400px;
+
+ }
+ div{
+    background-color: antiquewhite;
+    border: 2px solid red;
+    height: 50%;
+    width: 50%;
+ } */
+  /* div{
+    font-size: 50px;
+    border: 2px solid black;
+    background-color: aliceblue;
+    height: 400px;
+    width: 400px;
+  }
+  p{
+    border: 2px solid red;
+    background-color: antiquewhite;
+    font-size: 2em;
+    height: 50%;
+    width: 50%;
+   
+  } */
+   /* #parent{
+    font-size: 20px;
+   }
+   #child{
+    font-size: 2em;
+   }
+   #grandchild{
+    font-size: 2em;
+   } */
+    /* html{
+        font-size: 16px;  
+    }
+    div{
+        font-size: 2rem;
+    } */
+     div{
+        border: 2px solid black;
+        height: 30vh;
+        width: 50vw;
+     }

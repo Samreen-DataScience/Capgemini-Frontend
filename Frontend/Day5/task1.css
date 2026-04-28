@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* BACKGROUND */
+body {
+  height: 100vh;
+  background: #2f3b4c;
+  color: white;
+}
+
+/* TOP TOGGLE */
+.top {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: 120px;
+  padding-top: 60px;
+}
+
+/* TOGGLE DESIGN */
+.toggle {
+  width: 45px;
+  height: 22px;
+  background: #a855f7;
+  border-radius: 20px;
+  position: relative;
+}
+
+.toggle::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  right: 3px;
+  top: 2px;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+  padding: 60px;
+}
+
+/* LEFT */
+.left {
+  width: 40%;
+  padding-left: 250px;
+}
+
+.left h1 {
+  font-size: 40px;
+  line-height: 1.3;
+}
+
+.left span {
+  font-weight: bold;
+}
+
+.left p {
+  margin-top: 20px;
+  color: #aab3c5;
+}
+
+/* RIGHT */
+.right {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* BOX */
+.box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #3a4658;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+/* ICON */
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* COLORS */
+.html {
+  background: #ffe0cc;
+  color: #ff6a00;
+}
+
+.css {
+  background: #d4ffe8;
+  color: #00b86b;
+}
+
+.js {
+  background: #e0e7ff;
+  color: #4a6cf7;
+}
+
+.acc {
+  background: #f3e0ff;
+  color: #a855f7;
+}
+
+/* TEXT */
+.box p {
+  font-size: 18px;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 800px;
+        }
+        #main{
+            padding: 50px;
+            display: flex;
+            gap: 30px;
+        }
+        #b1{
+            background-color: bisque;
+        }
+        #b2{
+            background-color: burlywood;
+        }
+        #b3{
+            background-color: aqua;
+        }
+        #b4{
+            background-color: cadetblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div tabindex="1" id="b1">Box1</div>
+        <div tabindex="2" id="b2">Box2</div>
+        <div tabindex="3" id="b3">Box3</div>
+        <div tabindex="4"id="b4">Box4</div>
+    </div>
+    <h1 draggable="true">Content dragable</h1>
+    <h1 contenteditable="true">Content Editable</h1>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* Descendent-space */
+/* div h1{
+    color: crimson
+} */
+ /* Child-(greaterthan) > */
+div > div{
+    color: blueviolet;
+}
+ /* Adjacent sibling-+ */
+ /* div + div{
+    color: blueviolet;
+ } */
+  /* General Sibling */
+  /* div ~ p{
+    color: brown;
+  } */

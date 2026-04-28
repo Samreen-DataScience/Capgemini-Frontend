@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <style>
+        .selected {
+            background-color: goldenrod;
+            height: 30px;
+            text-align: center;
+        }
+        #todo {
+            width: 800px;
+            height: 500px;
+            margin: 80px auto;
+            text-align: center;
+            background-color: rgb(184, 181, 181);
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+        #task{
+            height: 40px;
+            width: 300px;
+            text-align: center;
+            background-color:rgb(96, 135, 137);
+            border: 2px solid black;
+            border-radius: 10px;
+            color: black;
+            font-size: 20px;
+        }
+        #task::placeholder {
+           color: black;
+        }
+            button {
+                height: 40px;
+                width: 150px;
+                border: 2px solid black;
+                border-radius: 10px;
+                color: black;
+                font-size: 20px;
+                
+            }
+            #list {
+                margin-top: 20px;
+                text-align: left;
+            }
+            .task-item {
+                padding: 10px;
+                border-bottom: 1px solid black;
+            }
+            #play{
+                background-color:purple;
+                margin-left: 20px;
+                color: white;
+            }
+            #add{
+                background-color: darkgreen;
+                color: white;
+                margin-right: 20px;
+            }
+            #edit{
+                background-color: darkblue;
+                color: white;
+                 margin-right: 20px;
+               
+            }
+            #delete{
+                background-color: darkred;
+                color: white;
+                 margin-right: 20px;
+            }
+
+    </style>
+</head>
+<body>
+    <div id="todo">
+
+    <h1>To Do List</h1>
+
+    <input type="text" id="task" placeholder="Enter a new task">
+    <button id="play">Play</button>
+
+    <br><br>
+
+    <button id="add">Add</button>
+    <button id="edit">Edit</button>
+    <button id="delete">Delete</button>
+
+    <hr>
+
+    <!-- Task list will appear here -->
+    <div id="list"></div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
